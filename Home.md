@@ -2,9 +2,9 @@
 ***
 ## Agile-project group members:
 
-* Beth Jones
-* Alex Scott
-* Liam Palmers
+* Participant #1 ( Full name)
+* Participant #2 ( Full name)
+* Participant #3 ( Full name)
 
 ## Table of Contents
 * [Stakeholder Register]
