@@ -32,8 +32,8 @@ Iteration 3 [Click Here](https://github.com/anastasiamozz/Agile-project/blob/mai
 
 
 
-Progress Report: Iteration 1:
+Progress Report: Iteration 1 [Click Here](https://github.com/anastasiamozz/Agile-project/blob/main/Iteration%201/Progress%20report.docx)
 
-Progress Report: Iteration 2:
+Progress Report: Iteration 2 [Click Here](https://github.com/anastasiamozz/Agile-project/blob/main/Iteration%202/Progress%20Report%20I2.docx)
 
-Progress Report: Iteration 3:
+Progress Report: Iteration 3 [Click Here](https://github.com/anastasiamozz/Agile-project/blob/main/Iteration%203/Progress%20Report%20I3.docx)
